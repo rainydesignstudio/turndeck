@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img">
+  <title>TurnDeck mark (dark)</title>
+  <desc>Adopted TurnDeck refined T mark with hand-off bar, cursor stem, and folded return leader.</desc>
+<path id="handoff" fill="#22C7B8" d="M19 18H67L77 28 67 38H19Q14 38 14 33V23Q14 18 19 18Z"/>
+<rect id="cursor" x="36" y="47" width="20" height="64" rx="5" fill="#F2F5F8"/>
+<path id="return" fill="#F5A623" d="M80 18H92Q114 18 114 40V60Q114 82 92 82H83V93L64 74 83 55V66H90Q96 66 96 60V44Q96 38 90 38H80L90 28Z"/>
+</svg>
